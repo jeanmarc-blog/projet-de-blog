@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/Redemarrage_blog.md",
+                "file": "content/posts/pourquoi-pas-décembre.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Redemarrage_blog"
+              "title": "pourquoi-pas-décembre"
             }
           }
         ]
@@ -176,7 +176,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "content/posts/Redemarrage_blog.md"
+                "file": "content/posts/pourquoi-pas-décembre.md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -202,6 +202,7 @@
   },
   "active": "79f17a41ad3360da",
   "lastOpenFiles": [
+    "content/posts/Redemarrage_blog.md",
     "content/posts/pourquoi-pas-décembre.md",
     "public/img/calendrier.jpg",
     "static/img/calendrier.jpg",
@@ -211,7 +212,6 @@
     "content/posts/fausses-excuses.md",
     "posts/lancer-un-blog.md",
     "content/posts/reprise-du-blog.md",
-    "content/posts/Redemarrage_blog.md",
     "content/posts/relance-2026.md",
     "public/micronouvelles/index.xml",
     "public/posts/pourquoi-pas-décembre/index.html",

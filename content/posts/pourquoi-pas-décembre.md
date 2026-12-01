@@ -35,7 +35,7 @@ La rédaction systématique d’un carnet mensuel va d’une certaine manière �
 
 Alors, en ce premier jour de décembre, je ne sais pas si un carnet verra le jour ou non. En tout cas, aujourd’hui, je reprends le contrôle de mon blog en faisant preuve de lâcher-prise. C’est certainement un peu contradictoire, mais pas tant que cela. Je suis le capitaine à la barre. Je choisis le moment où une idée, une réflexion (comme celle-ci) ou un projet est suffisamment mûr pour être publié. 
 
-Je ne souhaite pas m’imposer un rythme ni un contenu formaté, comme peuvent l’être mes précédents carnets.
+Je ne souhaite pas m’imposer un rythme ni un contenu formaté, comme peuvent l’être mes précédents carnets. J’ai déjà renoncé au [défi d’écrire 100 articles en 100 jours](/posts/100articles/).
 
 Vous l’aurez certainement compris, je ne ferme pas ce blog, je n’abandonne pas l’idée de publier, je veux *juste* retrouver ce qui donne du sens à ma démarche : écrire. Et pour que cela soit pertinent à mes yeux, je le ferai lorsque je l’aurai décidé, sans la pression des jours qui passent, des échéances, des obligations.
 
