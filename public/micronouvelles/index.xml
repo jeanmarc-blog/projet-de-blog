@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Micronouvelles on Mon carnet numérique</title>
+		<link>http://localhost:1313/micronouvelles/</link>
+		<description>Recent content in Micronouvelles on Mon carnet numérique</description>
+		<generator>Hugo</generator>
+		<language>fr</language>
+		
+		
+		
+		
+			<atom:link href="http://localhost:1313/micronouvelles/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>http://localhost:1313/micronouvelles/faire-mouche/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/micronouvelles/faire-mouche/</guid>
+				<description>&lt;p&gt;L’insecte ne cessait de virevolter à vive allure. Inlassablement, il se cognait à la vitre et repartait dans une autre direction. Un peu vexé, Mouche le chat avait abandonné toute lutte et s’était couché sur le tapis, succombant au sommeil. Je ne m’avouai pas vaincu. Je saisis le journal du jour, le roulai en une matraque et, déterminé à en finir, poursuivis l’intrus. Stratégiquement, je le bloquai dans un coin et lui barrai toute échappatoire. Le coup tomba sec, rageur : vlan ! L’insecte assommé s’écrasa au sol.&#xA;Bâillant, le chat n’y prêta aucune attention.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

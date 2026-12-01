@@ -1,0 +1,2 @@
+L’insecte ne cessait de virevolter à vive allure. Inlassablement, il se cognait à la vitre et repartait dans une autre direction. Un peu vexé, Mouche le chat avait abandonné toute lutte et s’était couché sur le tapis, succombant au sommeil. Je ne m’avouai pas vaincu. Je saisis le journal du jour, le roulai en une matraque et, déterminé à en finir, poursuivis l’intrus. Stratégiquement, je le bloquai dans un coin et lui barrai toute échappatoire. Le coup tomba sec, rageur : vlan ! L’insecte assommé s’écrasa au sol. 
+Bâillant, le chat n’y prêta aucune attention.

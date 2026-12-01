@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Thu, 26 Nov 2026 15:22:15 +0100</lastBuildDate>
+			<lastBuildDate>Tue, 01 Dec 2026 18:51:12 +0100</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Pourquoi je n&#39;écrirai pas (forcément) le carnet de décembre</title>
+				<link>http://localhost:1313/posts/pourquoi-pas-d%C3%A9cembre/</link>
+				<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/posts/pourquoi-pas-d%C3%A9cembre/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Photo de &lt;a href=&#34;https://unsplash.com/fr/@towfiqu999999?utm_source=unsplash&amp;amp;utm_medium=referral&amp;amp;utm_content=creditCopyText&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Towfiqu barbhuiya&lt;/a&gt;sur &lt;a href=&#34;https://unsplash.com/fr/photos/un-calendrier-avec-des-boutons-poussoirs-rouges-epingles-bwOAixLG0uc?utm_source=unsplash&amp;amp;utm_medium=referral&amp;amp;utm_content=creditCopyText&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Unsplash&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;mon-point-de-départ&#34;&gt;Mon point de départ&lt;/h2&gt;&#xA;&lt;p&gt;Aujourd’hui, c’est le 1er décembre. Et je devrais commencer un nouveau carnet mensuel. Mais, une question se fait jour : &lt;strong&gt;pourquoi devrais-je commencer ce carnet mensuel ?&lt;/strong&gt; Au-delà de la pertinence du contenu, j’interroge plutôt la motivation à long terme dans la tenue de ce blog.&lt;/p&gt;&#xA;&lt;p&gt;J’ai créé cet espace personnel en 2020. À cette époque, l’intelligence artificielle (IA) grand public n’existait pas encore. Je me suis initié au code avec ce que je trouvais sur internet. J’ai tenté, à plusieurs reprises, de lancer un format de &lt;a href=&#34;http://localhost:1313/tags/carnet/&#34;&gt;carnets mensuels&lt;/a&gt;, avec plus ou moins de succès, d’envie, de motivation. Et puis, il y a eu une pause de près de 6 ans. Pause pendant laquelle ce site a hiberné ; quasi plus aucune publication.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Contact</title>
 				<link>http://localhost:1313/contact/</link>
@@ -39,7 +46,7 @@
 				<link>http://localhost:1313/carnets/novembre-2026/</link>
 				<pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/carnets/novembre-2026/</guid>
-				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;em&gt;Si la saison change, la vocation de cet espace aussi : d’un blog initial, il est devenu, l’espace de quelques jours un jardin numérique pour ressembler, maintenant, à un carnet de curiosité, rédigé en direct et surtout sans pression. Maintenant, je cherche le bon ton, la bonne ligne éditoriale, je soumets ma rédaction à des IA pour récolter leurs avis et je constate que je leur fais trop confiance. Je reprends le contrôle !&lt;/em&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;em&gt;Si la saison change, la vocation de cet espace aussi : d’un blog initial, il est devenu, l’espace de quelques jours, un jardin numérique pour ressembler, maintenant, à un carnet de curiosité, rédigé en direct et surtout sans pression. Maintenant, je cherche le bon ton, la bonne ligne éditoriale, je soumets ma rédaction à des IA pour récolter leurs avis et je constate que je leur fais trop confiance. Je reprends le contrôle !&lt;/em&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
 			</item>
 			<item>
 				<title>Octobre 2026</title>
@@ -103,13 +110,6 @@
 				<pubDate>Sat, 26 Sep 2026 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/actuel/</guid>
 				<description>&lt;p&gt;&lt;em&gt;Mise à jour du 26.09.2026&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Cette page s&amp;rsquo;inspire du concept &lt;a href=&#34;https://sive.rs/nowff&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;&amp;quot;&lt;em&gt;Now&lt;/em&gt;&amp;quot;&lt;/a&gt;. Elle reflète ce qui occupe mon attention aujourd&amp;rsquo;hui. Elle est mise à jour lorsque mes priorités changent.&lt;/p&gt;&#xA;&lt;h2 id=&#34;le-blog&#34;&gt;Le blog&lt;/h2&gt;&#xA;&lt;p&gt;Je reconstruis progressivement ce carnet de blog, sans repartir pour autant de zéro. Mon objectif est de mieux comprendre le fonctionnement d&amp;rsquo;un site statique et de publier régulièrement plutôt que parfaitement. Je progresse par tâtonnements, par erreurs, par petites touches. Ce n&amp;rsquo;est pas parfait, et cela ne le sera sans doute jamais. Ce n&amp;rsquo;est pas ce que je recherche d&amp;rsquo;ailleurs.&lt;/p&gt;</description>
-			</item>
-			<item>
-				<title>Redémarrer mon blog</title>
-				<link>http://localhost:1313/posts/redemarrage_blog/</link>
-				<pubDate>Tue, 22 Sep 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/posts/redemarrage_blog/</guid>
-				<description>&lt;h1 id=&#34;il-est-temps-de-recommencer&#34;&gt;Il est temps de recommencer&lt;/h1&gt;&#xA;&lt;p&gt;Cela fait plusieurs années que ce blog est resté en jachère. Je l&amp;rsquo;avais même un peu oublié. Et aujourd&amp;rsquo;hui, j&amp;rsquo;ai eu envie d&amp;rsquo;y revenir. Mais, je ne l&amp;rsquo;ai pas fait seul. Je me suis tourné vers l&amp;rsquo;intelligence artificielle pour m&amp;rsquo;aider. J&amp;rsquo;ai sollicité &lt;a href=&#34;https://lumo.proton.me/guest&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Lumo&lt;/a&gt; qui est le service proposé par Proton. Contrairement aux géants Chatgpt, Claude ou Gemini, Proton met en avant la confidentialité des données. L&amp;rsquo;assistant conversationnel m&amp;rsquo;a permis de repérer des erreurs et de les corriger. Le blog connaît donc un nouveau départ. Je m&amp;rsquo;adresserai à l&amp;rsquo;IA pour le faire évoluer. C&amp;rsquo;est du moins le projet.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Juillet 2021</title>
@@ -179,7 +179,7 @@
 				<link>http://localhost:1313/posts/fausses-excuses/</link>
 				<pubDate>Sun, 30 Aug 2020 18:26:53 +0200</pubDate>
 				<guid>http://localhost:1313/posts/fausses-excuses/</guid>
-				<description>&lt;p&gt;&lt;em&gt;Mise à jour le 31 août 2020&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;trouver-la-bonne-excuse&#34;&gt;Trouver la bonne excuse&lt;/h2&gt;&#xA;&lt;p&gt;En lisant le blog de &lt;a href=&#34;https://leportella.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Letitia Portella&lt;/a&gt;, je me suis arrêté sur un article où elle explique son cheminement et les motivations à lancer son blog : &lt;a href=&#34;https://leportella.com/why-have-a-blog.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;pourquoi vous devriez avoir un blog et y écrire&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Elle y décrit aussi &lt;strong&gt;4 fausses &amp;ldquo;bonnes&amp;rdquo; excuses de ne pas se lancer&lt;/strong&gt;. Je les reprends aussi, parce que elles ont été les miennes à un moment donné. Mais, &lt;a href=&#34;http://localhost:1313/posts/lancer-un-blog/#quelques-motivations-pour-se-lancer&#34;&gt;j&amp;rsquo;en ai trouvé d&amp;rsquo;autres qui m&amp;rsquo;ont motivé à me lancer&lt;/a&gt;&lt;sup id=&#34;fnref:1&#34;&gt;&lt;a href=&#34;#fn:1&#34; class=&#34;footnote-ref&#34; role=&#34;doc-noteref&#34;&gt;1&lt;/a&gt;&lt;/sup&gt;. Et surtout, j&amp;rsquo;ai pris l&amp;rsquo;habitude de partager mon ras-le-bol avec d&amp;rsquo;autres blogueurs-amis qui ont su trouvé les mots pour me motiver à nouveau.&lt;/p&gt;</description>
+				<description>&lt;p&gt;&lt;em&gt;Mise à jour le 31 août 2020&lt;/em&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;trouver-la-bonne-excuse&#34;&gt;Trouver la bonne excuse&lt;/h2&gt;&#xA;&lt;p&gt;En lisant le blog de &lt;a href=&#34;https://leportella.com/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Letitia Portella&lt;/a&gt;, je me suis arrêté sur un article où elle explique son cheminement et les motivations à lancer son blog : &lt;a href=&#34;https://leportella.com/why-have-a-blog.html&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;pourquoi vous devriez avoir un blog et y écrire&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Elle y décrit aussi &lt;strong&gt;4 fausses &amp;ldquo;bonnes&amp;rdquo; excuses de ne pas se lancer&lt;/strong&gt;. Je les reprends aussi, parce que elles ont été les miennes à un moment donné. Mais, &lt;a href=&#34;http://localhost:1313/posts/lancer-un-blog/#quelques-motivations-pour-se-lancer&#34;&gt;j&amp;rsquo;en ai trouvé d&amp;rsquo;autres qui m&amp;rsquo;ont motivé à me lancer&lt;/a&gt;. Et surtout, j&amp;rsquo;ai pris l&amp;rsquo;habitude de partager mon ras-le-bol avec d&amp;rsquo;autres blogueurs-amis qui ont su trouvé les mots pour me motiver à nouveau.&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>Lancer son propre blog</title>
@@ -285,6 +285,13 @@
 				<pubDate>Fri, 26 Jun 2020 00:00:00 +0000</pubDate>
 				<guid>http://localhost:1313/posts/ma-petite-boite-a-outils/</guid>
 				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;em&gt;De bons outils font de bons ouvriers.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;p&gt;À la mi-mars, Philippe Golaz a publié sur son blog &lt;a href=&#34;https://philippegolaz.ch/faire-eglise-sur-internet-a-lheure-du-coronavirus/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;L’Eglise sur internet à l’heure du coronavirus&lt;/a&gt;. Il y présente réflexions personnelles, plate-formes, outils et matériels pour &lt;em&gt;être Église autrement&lt;/em&gt;.&lt;/p&gt;&#xA;&lt;p&gt;En relisant ce billet, j&amp;rsquo;ai eu envie de partager ma &lt;strong&gt;boîte à outils&lt;/strong&gt;, celle du (modeste) blogueur que je suis.&lt;/p&gt;&#xA;&lt;h2 id=&#34;le-matériel&#34;&gt;Le matériel&lt;/h2&gt;&#xA;&lt;p&gt;Rien de bien extraordinaire ni d&amp;rsquo;onéreux.&lt;/p&gt;&#xA;&lt;p&gt;L&amp;rsquo;essentiel :&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Un carnet et un stylo (marque, modèle et format laissés à votre appréciation). C&amp;rsquo;est tout bête, mais ça ne prend pas de place et c&amp;rsquo;est utile pour écrire le début de quelque chose, la fin d&amp;rsquo;autre chose, une citation, une référence, un contact et tant d&amp;rsquo;infos pouvant se révéler utiles.&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.apple.com/chfr/macbook-pro/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Un MacBook Pro&lt;/a&gt;. Pas besoin du dernier modèle, le mien est âgé de 7 ans environ.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Ce qui suit est optionnel :&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>http://localhost:1313/micronouvelles/faire-mouche/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/micronouvelles/faire-mouche/</guid>
+				<description>&lt;p&gt;L’insecte ne cessait de virevolter à vive allure. Inlassablement, il se cognait à la vitre et repartait dans une autre direction. Un peu vexé, Mouche le chat avait abandonné toute lutte et s’était couché sur le tapis, succombant au sommeil. Je ne m’avouai pas vaincu. Je saisis le journal du jour, le roulai en une matraque et, déterminé à en finir, poursuivis l’intrus. Stratégiquement, je le bloquai dans un coin et lui barrai toute échappatoire. Le coup tomba sec, rageur : vlan ! L’insecte assommé s’écrasa au sol.&#xA;Bâillant, le chat n’y prêta aucune attention.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

@@ -6,10 +6,10 @@
     <lastmod>2026-11-22T11:10:23+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-11-26T15:14:50+01:00</lastmod>
+    <lastmod>2026-12-01T17:41:03+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/%C3%A9criture/</loc>
-    <lastmod>2026-11-24T16:53:55+01:00</lastmod>
+    <lastmod>2026-12-01T17:41:03+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/bangs/</loc>
     <lastmod>2026-11-16T18:24:08+01:00</lastmod>
@@ -18,10 +18,10 @@
     <lastmod>2026-11-16T18:24:08+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/outils/</loc>
-    <lastmod>2026-11-16T18:24:08+01:00</lastmod>
+    <lastmod>2026-12-01T17:37:36+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-11-26T15:14:50+01:00</lastmod>
+    <lastmod>2026-12-01T17:41:03+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/ia/</loc>
     <lastmod>2026-11-24T16:53:55+01:00</lastmod>
@@ -33,16 +33,19 @@
     <lastmod>2026-11-24T16:53:55+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/carnet/</loc>
-    <lastmod>2026-11-26T15:14:50+01:00</lastmod>
+    <lastmod>2026-11-27T10:47:12+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnets/novembre-2026/</loc>
-    <lastmod>2026-11-26T15:14:50+01:00</lastmod>
+    <lastmod>2026-11-27T10:47:12+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/pourquoi-pas-d%C3%A9cembre/</loc>
+    <lastmod>2026-12-01T17:41:03+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/carnets/octobre-2026/</loc>
     <lastmod>2026-10-31T09:41:55+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/blog/</loc>
-    <lastmod>2026-11-22T22:41:06+01:00</lastmod>
+    <lastmod>2026-12-01T17:37:36+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/obsidian-et-word/</loc>
     <lastmod>2026-11-07T21:27:12+01:00</lastmod>
@@ -74,12 +77,6 @@
     <loc>http://localhost:1313/actuel/</loc>
     <lastmod>2026-11-15T17:03:04+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/exp%C3%A9rience/</loc>
-    <lastmod>2026-10-09T13:59:10+02:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/posts/redemarrage_blog/</loc>
-    <lastmod>2026-10-09T13:59:10+02:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/juillet/</loc>
     <lastmod>2026-11-22T22:41:06+01:00</lastmod>
   </url><url>
@@ -105,7 +102,7 @@
     <lastmod>2026-10-06T11:26:21+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/pratique/</loc>
-    <lastmod>2026-10-06T11:26:21+02:00</lastmod>
+    <lastmod>2026-12-01T17:36:58+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/projet/</loc>
     <lastmod>2026-10-10T08:07:31+02:00</lastmod>
@@ -117,13 +114,13 @@
     <lastmod>2026-10-07T10:57:01+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/expression/</loc>
-    <lastmod>2026-10-06T11:26:16+02:00</lastmod>
+    <lastmod>2026-12-01T17:36:58+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/fausses-excuses/</loc>
-    <lastmod>2026-10-06T11:25:14+02:00</lastmod>
+    <lastmod>2026-12-01T17:36:58+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/motivation/</loc>
-    <lastmod>2026-10-06T11:25:14+02:00</lastmod>
+    <lastmod>2026-12-01T17:36:58+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/diffusion/</loc>
     <lastmod>2026-10-26T15:36:37+01:00</lastmod>
@@ -156,7 +153,7 @@
     <lastmod>2026-10-06T11:26:16+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/geek/</loc>
-    <lastmod>2026-10-27T16:07:32+01:00</lastmod>
+    <lastmod>2026-12-01T17:37:36+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/publication-sur-netlify/</loc>
     <lastmod>2026-10-27T16:07:32+01:00</lastmod>
@@ -165,7 +162,7 @@
     <lastmod>2026-09-28T08:42:14+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/premiers-pas-avec-github/</loc>
-    <lastmod>2026-09-28T08:42:14+02:00</lastmod>
+    <lastmod>2026-12-01T17:37:36+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/idees/</loc>
     <lastmod>2026-10-26T15:38:54+01:00</lastmod>
@@ -188,6 +185,9 @@
     <loc>http://localhost:1313/posts/ma-petite-boite-a-outils/</loc>
     <lastmod>2026-10-06T11:24:26+02:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/micronouvelles/faire-mouche/</loc>
+    <lastmod>2026-11-29T08:53:55+01:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/posts/</loc>
     <lastmod>2026-10-25T16:34:04+01:00</lastmod>
   </url><url>
@@ -195,5 +195,8 @@
     <lastmod>2026-10-13T09:49:08+02:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
+  </url><url>
+    <loc>http://localhost:1313/micronouvelles/</loc>
+    <lastmod>2026-11-29T08:53:55+01:00</lastmod>
   </url>
 </urlset>

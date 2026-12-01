@@ -16,7 +16,7 @@ showFullContent = false
 
 En lisant le blog de [Letitia Portella](https://leportella.com/), je me suis arrêté sur un article où elle explique son cheminement et les motivations à lancer son blog : [pourquoi vous devriez avoir un blog et y écrire](https://leportella.com/why-have-a-blog.html). 
 
-Elle y décrit aussi **4 fausses "bonnes" excuses de ne pas se lancer**. Je les reprends aussi, parce que elles ont été les miennes à un moment donné. Mais, [j'en ai trouvé d'autres qui m'ont motivé à me lancer](/posts/lancer-un-blog/#quelques-motivations-pour-se-lancer)[^1]. Et surtout, j'ai pris l'habitude de partager mon ras-le-bol avec d'autres blogueurs-amis qui ont su trouvé les mots pour me motiver à nouveau.
+Elle y décrit aussi **4 fausses "bonnes" excuses de ne pas se lancer**. Je les reprends aussi, parce que elles ont été les miennes à un moment donné. Mais, [j'en ai trouvé d'autres qui m'ont motivé à me lancer](/posts/lancer-un-blog/#quelques-motivations-pour-se-lancer). Et surtout, j'ai pris l'habitude de partager mon ras-le-bol avec d'autres blogueurs-amis qui ont su trouvé les mots pour me motiver à nouveau.
 
 [^1]: Ces raisons m'ont parfois convaincu de ne plus bloguer. Relèvent-elles du complexe ? Elles n'ont en tout cas pas eu le dernier mot. Heureusement… pour vous.
 
