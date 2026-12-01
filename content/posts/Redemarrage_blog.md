@@ -6,7 +6,7 @@ tags = ["RELANCE", "BLOG", "EXPÉRIENCE"]
 keywords = ["", ""]
 description = "En octobre 2026, je me remets à ce blog en comptant sur l'IA pour m'aider à évoluer positivement"
 showFullContent = false
-draft = true
+draft = false
 +++
 # Il est temps de recommencer
 Cela fait plusieurs années que ce blog est resté en jachère. Je l'avais même un peu oublié. Et aujourd'hui, j'ai eu envie d'y revenir. Mais, je ne l'ai pas fait seul. Je me suis tourné vers l'intelligence artificielle pour m'aider. J'ai sollicité [Lumo](https://lumo.proton.me/guest) qui est le service proposé par Proton. Contrairement aux géants Chatgpt, Claude ou Gemini, Proton met en avant la confidentialité des données. L'assistant conversationnel m'a permis de repérer des erreurs et de les corriger. Le blog connaît donc un nouveau départ. Je m'adresserai à l'IA pour le faire évoluer. C'est du moins le projet.

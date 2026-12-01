@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/pourquoi-pas-décembre.md",
+                "file": "content/posts/Redemarrage_blog.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "pourquoi-pas-décembre"
+              "title": "Redemarrage_blog"
             }
           }
         ]
@@ -176,7 +176,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "content/posts/pourquoi-pas-décembre.md"
+                "file": "content/posts/Redemarrage_blog.md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -202,11 +202,11 @@
   },
   "active": "79f17a41ad3360da",
   "lastOpenFiles": [
+    "content/posts/pourquoi-pas-décembre.md",
     "public/img/calendrier.jpg",
     "static/img/calendrier.jpg",
     "content/carnets/novembre-2026.md",
     "carnets/octobre-2026.md",
-    "content/posts/pourquoi-pas-décembre.md",
     "carnets/octobre-2026 1.md",
     "content/posts/fausses-excuses.md",
     "posts/lancer-un-blog.md",
@@ -246,7 +246,6 @@
     "static/img/nov26/arbres.jpg",
     "public/img/nov26/moulin.jpg",
     "public/img/moulin.jpg",
-    "public/img/nov26/arbres.jpg",
     "content/carnets/_index.md",
     "Sans titre.canvas"
   ]
