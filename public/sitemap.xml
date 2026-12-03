@@ -2,16 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/posts/m%C3%A9tamorphose/</loc>
+    <lastmod>2026-12-03T18:34:52+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/blog/</loc>
+    <lastmod>2026-12-03T18:34:52+01:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/tags/%C3%A9criture/</loc>
-    <lastmod>2026-12-01T19:14:26+01:00</lastmod>
+    <lastmod>2026-12-03T18:34:52+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-01T19:14:26+01:00</lastmod>
+    <lastmod>2026-12-03T18:34:52+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/pourquoi-pas-d%C3%A9cembre/</loc>
-    <lastmod>2026-12-01T19:14:26+01:00</lastmod>
+    <loc>http://localhost:1313/tags/relance/</loc>
+    <lastmod>2026-12-03T18:34:52+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
+    <lastmod>2026-12-03T18:34:52+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/pourquoi-pas-d%C3%A9cembre/</loc>
     <lastmod>2026-12-01T19:14:26+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/contact/</loc>
@@ -44,9 +53,6 @@
     <loc>http://localhost:1313/carnets/octobre-2026/</loc>
     <lastmod>2026-10-31T09:41:55+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/tags/blog/</loc>
-    <lastmod>2026-12-01T19:08:19+01:00</lastmod>
-  </url><url>
     <loc>http://localhost:1313/posts/obsidian-et-word/</loc>
     <lastmod>2026-11-07T21:27:12+01:00</lastmod>
   </url><url>
@@ -58,9 +64,6 @@
   </url><url>
     <loc>http://localhost:1313/posts/100articles/</loc>
     <lastmod>2026-11-07T21:25:16+01:00</lastmod>
-  </url><url>
-    <loc>http://localhost:1313/tags/relance/</loc>
-    <lastmod>2026-12-01T19:08:19+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/obsidian/</loc>
     <lastmod>2026-11-12T11:09:05+01:00</lastmod>

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/posts/pourquoi-pas-décembre.md",
+                "file": "content/posts/métamorphose.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "pourquoi-pas-décembre"
+              "title": "métamorphose"
             }
           }
         ]
@@ -176,7 +176,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "content/posts/pourquoi-pas-décembre.md"
+                "file": "content/posts/métamorphose.md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -202,8 +202,14 @@
   },
   "active": "79f17a41ad3360da",
   "lastOpenFiles": [
-    "content/posts/Redemarrage_blog.md",
+    "public/posts/métamorphose/index.html",
+    "public/posts/métamorphose",
+    "public/img/metamorphose.jpg",
+    "content/posts/hello-le-monde.md",
+    "content/posts/métamorphose.md",
+    "content/posts/ma-petite-reflexion.md",
     "content/posts/pourquoi-pas-décembre.md",
+    "content/posts/Redemarrage_blog.md",
     "public/img/calendrier.jpg",
     "static/img/calendrier.jpg",
     "content/carnets/novembre-2026.md",
@@ -222,7 +228,6 @@
     "public/micronouvelles/faire-mouche/index.html",
     "public/micronouvelles/index.html",
     "public/micronouvelles/faire-mouche",
-    "public/micronouvelles",
     "content/posts/premiers-pas-avec-github.md",
     "content/micronouvelles/Faire mouche.md",
     "img(nov26/).md",
@@ -240,13 +245,9 @@
     "content/posts/janvier.md",
     "content/posts/fevrier.md",
     "posts/2026-11-16.md",
-    "content/posts/lancer-un-blog.md",
-    "content/contact.md",
     "static/img/contact2026.jpg",
     "static/img/nov26/arbres.jpg",
     "public/img/nov26/moulin.jpg",
-    "public/img/moulin.jpg",
-    "content/carnets/_index.md",
     "Sans titre.canvas"
   ]
 }
