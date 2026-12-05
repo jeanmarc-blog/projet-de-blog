@@ -104,7 +104,7 @@ Ce matin, j’ai relu le premier jet du [carnet de novembre 2020](/posts/novembr
 En plus d’un possible essai d’une micronouvelle, j’ai encore envie d’écrire quelques billets autour de l’écriture. Sans que ce soit les titres définitifs, il m’en est venu quelques-uns, que je laisse là, histoire de ne pas les oublier :
 
 - *Pour qui créons-nous?* qui posera la question du public qu’un auteur/artiste cherche à atteindre
-- *Anatomie d’une métamorphose*. Titre et contenu proposé par une IA pour synthétiser tout le chemin parcouru depuis la relance de mon carnet à la version actuelle.
+- *[Anatomie d’une métamorphose](/posts/métamorphose/)*. Titre et contenu proposé par une IA pour synthétiser tout le chemin parcouru depuis la relance de mon carnet à la version actuelle.
 - *Je me suis laissé prendre au piège* où je vais expliciter mon rapport à l’IA.
 
 ### Pour aller plus loin

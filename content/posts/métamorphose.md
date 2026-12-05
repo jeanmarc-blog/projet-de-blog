@@ -12,10 +12,10 @@ statut:
 ---
 *Photo de [Suzanne D. Williams](https://unsplash.com/fr/@scw1217?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText) sur [Unsplash](https://unsplash.com/fr/photos/papillon-monarque-chrysalides-et-papillon-VMKBFR6r_jg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText)*
 
-## Un regard plein de doutes.
+## Un regard plein de doutes
 Il y a quelques jours, j’ai regardé mon carnet numérique et je l’ai trouvé trop peu séduisant au regard d’autres blogs. Je me demandais même si ce que j’y ai écrit depuis ces quelque six ans avait encore du sens et si je n’aurais pas avantage à tout recommencer, plutôt que d’essayer de *bidouiller* des bouts de codes pour rendre la police plus agréable, la page d’accueil plus avenante, si je n’avais avantage à insérer une image en première page. Bref, le doute - ou plutôt les doutes, car ils étaient nombreux - cherchait à me convaincre qu’il me fallait enfin mettre un terme à ce blog lancé voilà plus de six ans.
 
-## Une relecture attentive.
+## Une relecture attentive
 J’ai pris le temps de relire quelques-uns des articles que j’ai publiés, histoire de voir si certains pourraient être sauvegardés et repris ailleurs, dans un hypothétique énième projet de blog personnel.
 
 ### Plonger dans les archives
@@ -27,7 +27,7 @@ Je me suis encore replongé dans [ces lignes qui dataient de la même période](
 > *Hello (avatar que j’avais choisi alors) a compris que c'est le contenu qui compte. Et qu'il  n'est pas nécessaire de recourir à des artifices, des images, des effets sonores et visuels pour attirer et retenir le visiteur. Que ça fausse le contenu, que ça perd le lecteur. Le contenu et rien que le contenu. Si un dessin est plus parlant, alors qu'on publie le dessin sans autre forme explicative, puisqu'il est parlant.*
 
 Aujourd’hui, j’adhère complètement toujours et encore à ces mots.
-## La métamorphose commence. 
+## La métamorphose commence
 
 Peu à peu, une conviction apparaît : ce que je mets en avant, c’est bien le contenu, ce que j’écris, ce que je veux partager, ce qui m’interpelle. La forme doit être au service du contenu. Alors, oui, mon carnet pourrait certainement être plus attractif, mais est-ce que je recherche ? Est-ce là que j’ai envie de mettre mon énergie ?
 
@@ -41,7 +41,7 @@ Je renonce sciemment et avec conviction à la course à la récompense et à la 
 
 Tous ces arguments tissent une toile et font leur chemin. Plus je lisais, plus la suppression de mon carnet me semblait une erreur. En fait, le nœud de la question était ailleurs.
 
-## Quand la métamorphose est achevée.
+## Quand la métamorphose est achevée
 
 Au début, j’avais bien conscience qu’en lançant un nouveau projet de blog, j’allais tomber dans les mêmes travers : une phase d’excitation devant la nouveauté, un rythme de parution soutenu et un peu arbitraire, une stagnation, une lassitude, des doutes naissants et la conclusion : tout cela ne sert à rien !
 
@@ -63,7 +63,7 @@ Mais au contraire comment donner un nouvel élan à ce carnet, sans renier ce qu
 
 La réponse m’est évidente  : en le relisant et en  mettant en perspective ce que j’ai pu y publier avec aujourd’hui. Et ça, ça me motive à continuer… Mais sans pression !
 
-Et là, je suis bien.
+Et là, je suis bien, car finalement ce n’est pas tant mon blog qui a changé que le regard que je porte sur ce qu’il peut devenir.
 
 ### Pour aller plus loin
 
