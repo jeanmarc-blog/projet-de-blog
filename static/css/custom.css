@@ -182,43 +182,15 @@ article a {
   color: #4a6741;
 }
 
-/* Correction du menu mobile */
-
-/* Cache le menu mobile par défaut sous 600px */
-@media screen and (max-width: 600px) {
-  .menu__inner--mobile {
-    display: none !important;
-  }
-
-  .menu.open .menu__inner--mobile,
-  .menu.is-open .menu__inner--mobile,
-  .menu--open .menu__inner--mobile,
-  .menu-trigger.active + .menu .menu__inner--mobile {
-    display: flex !important;
-    flex-direction: column;
-  }
-}/* Cache totalement le conteneur du menu mobile (fond, bordures et ombres compris) */
-@media screen and (max-width: 600px) {
-  .menu__inner--mobile {
-    display: none !important;
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-  }
-
-  .menu.open .menu__inner--mobile,
-  .menu.is-open .menu__inner--mobile,
-  .menu--open .menu__inner--mobile,
-  .menu-trigger.active + .menu .menu__inner--mobile {
-    display: flex !important;
-    flex-direction: column;
-  }
-}/* Cache le conteneur mobile et ses éventuels pseudo-éléments sur mobile */
+/* Cache le menu mobile par defaut sous 600px */
 @media screen and (max-width: 600px) {
   .menu__inner--mobile,
   .menu__inner--mobile::before,
   .menu__inner--mobile::after {
     display: none !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
     content: none !important;
   }
 }
