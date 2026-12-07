@@ -184,42 +184,17 @@ article a {
 
 /* Correction du menu mobile */
 
+/* Cache le menu mobile par défaut sous 600px */
 @media screen and (max-width: 600px) {
-
-  .header {
-    margin-bottom: 2rem;
+  .menu__inner--mobile {
+    display: none !important;
   }
 
-  .menu {
-    position: relative;
-    margin-bottom: 1rem;
+  .menu.open .menu__inner--mobile,
+  .menu.is-open .menu__inner--mobile,
+  .menu--open .menu__inner--mobile,
+  .menu-trigger.active + .menu .menu__inner--mobile {
+    display: flex !important;
+    flex-direction: column;
   }
 }
-/* Masque le menu mobile par défaut et évite qu'il recouvre le titre */
-.menu__inner--mobile {
-  display: none;
-}
-
-/* Quand le menu est ouvert via une classe active courante */
-.menu.open .menu__inner--mobile,
-.menu.is-open .menu__inner--mobile,
-.menu--open .menu__inner--mobile,
-.menu-trigger.active + .menu .menu__inner--mobile {
-  display: flex;
-  flex-direction: column;
-}
-
-/* Empêche l'en-tête et le menu de flotter par-dessus le titre */
-.header,
-.header__inner,
-.menu {
-  position: relative;
-  z-index: 1;
-}
-/* Masque le bouton "menu" sur PC et tablette */
-@media screen and (min-width: 601px) {
-  .menu-trigger {
-    display: none;
-  }
-}
-
