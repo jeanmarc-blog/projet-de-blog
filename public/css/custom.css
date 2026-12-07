@@ -222,4 +222,10 @@ article a {
     display: none;
   }
 }
+/* Cache le panneau mobile tant qu'il n'est pas explicitement ouvert */
+@media screen and (max-width: 600px) {
+  .menu__inner--mobile {
+    display: none;
+  }
+}
 
