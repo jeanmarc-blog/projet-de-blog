@@ -197,4 +197,20 @@ article a {
     display: flex !important;
     flex-direction: column;
   }
+}/* Cache totalement le conteneur du menu mobile (fond, bordures et ombres compris) */
+@media screen and (max-width: 600px) {
+  .menu__inner--mobile {
+    display: none !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+
+  .menu.open .menu__inner--mobile,
+  .menu.is-open .menu__inner--mobile,
+  .menu--open .menu__inner--mobile,
+  .menu-trigger.active + .menu .menu__inner--mobile {
+    display: flex !important;
+    flex-direction: column;
+  }
 }
