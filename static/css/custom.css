@@ -213,4 +213,12 @@ article a {
     display: flex !important;
     flex-direction: column;
   }
+}/* Cache le conteneur mobile et ses éventuels pseudo-éléments sur mobile */
+@media screen and (max-width: 600px) {
+  .menu__inner--mobile,
+  .menu__inner--mobile::before,
+  .menu__inner--mobile::after {
+    display: none !important;
+    content: none !important;
+  }
 }
