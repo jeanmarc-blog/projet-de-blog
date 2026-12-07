@@ -182,8 +182,11 @@ article a {
   color: #4a6741;
 }
 
-/* Cache le menu mobile par defaut sous 600px */
+/* Masque le bouton menu, le menu mobile et les deux carrés sous 600px */
 @media screen and (max-width: 600px) {
+  .menu-trigger,
+  .menu-trigger::before,
+  .menu-trigger::after,
   .menu__inner--mobile,
   .menu__inner--mobile::before,
   .menu__inner--mobile::after {
