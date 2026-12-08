@@ -214,4 +214,37 @@ article a {
     max-width: 100%;
     overflow-x: auto;
   }
+}/* Cacher le déclencheur et la liste mobile en doublon */
+.menu-trigger,
+.menu__inner--mobile {
+  display: none !important;
+}
+
+/* Afficher une seule ligne propre sous le titre */
+.menu {
+  display: block !important;
+  margin-top: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.menu__inner,
+.menu__inner--desktop {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 0.4rem 1.2rem;
+  list-style: none;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+@media screen and (max-width: 600px) {
+  .menu__inner--mobile {
+    display: none !important;
+  }
+
+  .menu__inner,
+  .menu__inner--desktop {
+    display: flex !important;
+    flex-wrap: wrap !important;
+  }
 }
