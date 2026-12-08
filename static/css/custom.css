@@ -44,18 +44,19 @@ article a {
   color: #4a6741;
 }
 
-/* Supprimer le curseur et les traits décoratifs du thème Terminal */
+.header__inner {
+  border: none !important;
+}
+
+/* Supprimer définitivement le bouton menu mobile et tous les carrés/traits décoratifs */
 .logo__cursor,
 .logo__mark,
+.logo::before,
 .logo::after,
 .header::before,
 .header::after,
 .header__inner::before,
-.header__inner::after {
-  display: none !important;
-}
-
-/* Masquer définitivement le bouton menu mobile et les artéfacts associés */
+.header__inner::after,
 .menu-trigger,
 .menu-trigger::before,
 .menu-trigger::after,
@@ -63,15 +64,47 @@ article a {
 .menu__inner--mobile::before,
 .menu__inner--mobile::after {
   display: none !important;
+  content: none !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Afficher les liens du menu en clair sous le titre (PC et mobile) */
+.menu {
+  display: block !important;
+  margin-top: 0.6rem;
+  margin-bottom: 1.5rem;
+  border: none !important;
+  background: transparent !important;
+}
+
+.menu__inner {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 0.4rem 1.2rem;
+  list-style: none;
+  padding: 0 !important;
+  margin: 0 !important;
+  position: static !important;
   background: transparent !important;
   border: none !important;
   box-shadow: none !important;
-  content: none !important;
 }
 
-/* Garder les liens du menu visibles */
-.menu {
-  display: block !important;
+.menu__inner li {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.menu__inner a {
+  color: #5a7d5a;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.menu__inner a:hover {
+  text-decoration: underline;
 }
 
 /* Éléments des listes d'articles et métadonnées */
