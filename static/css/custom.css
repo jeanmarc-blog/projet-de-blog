@@ -182,25 +182,36 @@ article a {
   color: #4a6741;
 }
 
-/* Masque le bouton menu, le menu mobile et les deux carrés sous 600px */
-@media screen and (max-width: 600px) {
-  .menu-trigger,
-  .menu-trigger::before,
-  .menu-trigger::after,
-  .menu__inner--mobile,
-  .menu__inner--mobile::before,
-  .menu__inner--mobile::after {
-    display: none !important;
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    content: none !important;
-  }
-}
-.menu-trigger {
-  display: none !important;
-}
-
 .menu {
   display: block !important;
+  position: static !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
 }
+
+.menu__inner {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.menu__inner li {
+  display: inline-block;
+}
+
+.menu__inner a {
+  color: #5a7d5a;
+  text-decoration: none;
+}
+
+.menu-trigger,
+.menu-trigger::before,
+.menu-trigger::after,
+.menu__inner--mobile {
+  display: none !important;
+}}
