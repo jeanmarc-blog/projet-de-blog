@@ -214,4 +214,30 @@ article a {
 .menu-trigger::after,
 .menu__inner--mobile {
   display: none !important;
-}}
+}
+
+/* Menu horizontal sur mobile */
+@media screen and (max-width: 600px) {
+
+  .menu__inner {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 12px !important;
+  }
+
+  .menu__inner li {
+    display: inline-flex !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .menu__inner li a {
+    display: inline-block !important;
+    white-space: nowrap;
+  }
+}
+}

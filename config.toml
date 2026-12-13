@@ -37,25 +37,35 @@ paginate = 3
         identifier = "auteur"
         name = "auteur"
         url = "/about"
+	weight = 1
+
       [[languages.fr.menu.main]]
       	identifier = "blog"
 	name = "blog"
 	url = "/posts"
+	weight = 2
 
       [[languages.fr.menu.main]]
-        identifier = "contact"
-        name = "contact"
-        url = "/contact"
+  	identifier = "IA"
+	name = "IA"
+  	url = "/ia/"
+	weight = 3
 
       [[languages.fr.menu.main]]
         identifier = "Carnets"
         name = "carnets"
         url = "/carnets/"
+	weight = 4
 
-      [[langages.fr.menu.main]]
-  	identifier = "recherche"
-	name = "recherche"
-  	url = "/search/"
+      [[languages.fr.menu.main]]
+        identifier = "contact"
+        name = "contact"
+        url = "/contact"
+	weight = 5
+
+      
+
+      
    
 
 [markup]

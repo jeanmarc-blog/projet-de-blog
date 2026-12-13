@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/carnets/novembre-2026.md",
+                "file": "content/IA.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "novembre-2026"
+              "title": "IA"
             }
           }
         ]
@@ -176,7 +176,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "content/carnets/novembre-2026.md"
+                "file": "content/IA.md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -202,8 +202,10 @@
   },
   "active": "79f17a41ad3360da",
   "lastOpenFiles": [
-    "carnets/octobre.md",
+    "content/perspectives.md",
+    "content/IA.md",
     "content/carnets/novembre-2026.md",
+    "carnets/octobre.md",
     "carnets/octobre-2026 2.md",
     "content/posts/métamorphose.md",
     "public/posts/métamorphose/index.html",
@@ -243,8 +245,6 @@
     "content/posts/novembre.md",
     "content/posts/mars.md",
     "content/posts/juillet.md",
-    "content/posts/janvier.md",
-    "content/posts/fevrier.md",
     "static/img/contact2026.jpg",
     "static/img/nov26/arbres.jpg",
     "public/img/nov26/moulin.jpg",
