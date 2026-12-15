@@ -1,7 +1,7 @@
 ---
 title: Décembre 2026
 date: 2026-12-13
-draft: true
+draft: false
 tags:
   - CARNET
 description: Quelques instantanés que je publie dans mon dernier carnet de l'année 2026, histoire de me souvenir
