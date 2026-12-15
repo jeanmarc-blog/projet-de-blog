@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/IA.md",
+                "file": "content/carnets/decembre-2026.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "IA"
+              "title": "decembre-2026"
             }
           }
         ]
@@ -176,7 +176,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "content/IA.md"
+                "file": "content/carnets/decembre-2026.md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -202,21 +202,35 @@
   },
   "active": "79f17a41ad3360da",
   "lastOpenFiles": [
-    "content/perspectives.md",
-    "content/IA.md",
+    "public/img/dec26/exupery.webp",
     "content/carnets/novembre-2026.md",
+    "public/img/dec26/givre.webp",
+    "static/img/dec26/givre.webp",
+    "content/carnets/decembre-2026.md",
+    "public/img/dec26/givre.jpg",
+    "static/img/dec26/givre.jpg",
+    "public/img/givre.jpg",
+    "static/img/givre.jpg",
+    "public/givre.jpg",
+    "static/givre.jpg",
+    "public/carnets/decembre-2026/index.html",
+    "public/carnets/decembre-2026",
+    "public/img/dec26/st-gall.webp",
+    "public/img/dec26/morges.webp",
+    "public/img/dec26",
+    "content/posts/decembre.md",
+    "content/posts/métamorphose.md",
+    "content/posts/pourquoi-pas-décembre.md",
+    "content/micronouvelles/Faire mouche.md",
+    "content/IA.md",
+    "content/perspectives.md",
     "carnets/octobre.md",
     "carnets/octobre-2026 2.md",
-    "content/posts/métamorphose.md",
     "public/posts/métamorphose/index.html",
     "public/posts/métamorphose",
-    "public/img/metamorphose.jpg",
     "content/posts/hello-le-monde.md",
     "content/posts/ma-petite-reflexion.md",
-    "content/posts/pourquoi-pas-décembre.md",
     "content/posts/Redemarrage_blog.md",
-    "public/img/calendrier.jpg",
-    "static/img/calendrier.jpg",
     "carnets/octobre-2026.md",
     "carnets/octobre-2026 1.md",
     "content/posts/fausses-excuses.md",
@@ -228,26 +242,12 @@
     "public/posts/pourquoi-pas-décembre",
     "public/micronouvelles/page/1/index.html",
     "public/micronouvelles/page/1",
-    "public/micronouvelles/page",
-    "public/micronouvelles/faire-mouche/index.html",
-    "public/micronouvelles/index.html",
     "content/posts/premiers-pas-avec-github.md",
-    "content/micronouvelles/Faire mouche.md",
     "img(nov26/).md",
-    "public/img/nov26/brouillard.jpg",
-    "static/img/nov26/brouillard.jpg",
     "philosophie.md",
     "content/posts/jai-lu-orelien.md",
-    "public/img/orelien.jpg",
-    "static/img/orelien.jpg",
     "content/posts/mes-blogs.md",
     "content/posts/mesures.md",
-    "content/posts/novembre.md",
-    "content/posts/mars.md",
-    "content/posts/juillet.md",
-    "static/img/contact2026.jpg",
-    "static/img/nov26/arbres.jpg",
-    "public/img/nov26/moulin.jpg",
     "Sans titre.canvas"
   ]
 }

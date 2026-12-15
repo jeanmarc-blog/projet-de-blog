@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 13 Dec 2026 09:28:31 +0100</lastBuildDate>
+			<lastBuildDate>Mon, 14 Dec 2026 17:22:53 +0100</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Décembre 2026</title>
+				<link>http://localhost:1313/carnets/decembre-2026/</link>
+				<pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/carnets/decembre-2026/</guid>
+				<description>&lt;blockquote&gt;&#xA;&lt;p&gt;Chaque mois, je garde quelques traces écrites de ce qu&amp;rsquo;ont été les semaines passées. À terme, cela pourra devenir un vrai journal de bord. J&amp;rsquo;y rassemble quelques réflexions personnelles. Vous pourrez les découvrir dans &lt;a href=&#34;http://localhost:1313/tags/carnet/&#34;&gt;cette liste&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;prologue&#34;&gt;Prologue&lt;/h2&gt;&#xA;&lt;p&gt;Dans mes deux derniers carnets, ceux d’octobre et de novembre, j’ai consacré une grande partie du contenu à relater comment je suis arriver à relancer ce blog, les obstacles et les solutions trouvées pour qu’il devienne ce qu’il est maintenant.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Vous avez dit IA ? Oui, et pourquoi pas ?</title>
 				<link>http://localhost:1313/ia/</link>
