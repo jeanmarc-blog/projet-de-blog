@@ -5,7 +5,7 @@ draft: false
 tags:
   - CARNET
 description: Quelques instantanés que je publie dans mon dernier carnet de l'année 2026, histoire de me souvenir
-cover:
+cover: /img/machine.jpg
 ---
 >Chaque mois, je garde quelques traces écrites de ce qu'ont été les semaines passées. À terme, cela pourra devenir un vrai journal de bord. J'y rassemble quelques réflexions personnelles. Vous pourrez les découvrir dans [cette liste](/tags/carnet/).
 ## Prologue
