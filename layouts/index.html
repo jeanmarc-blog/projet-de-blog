@@ -12,29 +12,27 @@
 
 <hr>
 
-<h2>🖊️ Mon article du moment</h2>
+<h2>🖊️ Mes articles du moment</h2>
 
-<p>
-<a href="/posts/métamorphose/">... Anatomie d'une métamorphose (mais pas celle que je croyais)</a>
-</p>
+<ul>
+        {{ range first 3 (where .Site.RegularPages "Section" "posts") }}
+            <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+    </ul>
+
 
 
 <h2>📓 Carnet du mois</h2>
 
-<p><strong>Décembre 2026</strong></p>
-
+<ul>
+        {{ range first 1 (where .Site.RegularPages "Section" "carnets") }}
+            <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{ end }}
+    </ul>
 <p>
-Réflexion à propos du carnet de décembre</p>
-
-<p>
-<a href="/posts/pourquoi-pas-décembre/">... Découvrez mon billet</a>
-</p>
-<p>
-<a href="/carnets/decembre-2026/">... Parcourez mon carnet</a>
+Pour ne rien manquer des prochaines publications, abonnez-vous via le <a href = "https://carnetdeblog.netlify.app/index.xml"> flux rss</a>.
 </p>
 
-
-<hr>
 
 <h2>📚 Archives</h2>
 
