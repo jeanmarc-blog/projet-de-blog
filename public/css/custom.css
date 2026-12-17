@@ -20,7 +20,7 @@ a {
 }
 
 :root {
-  /* Remplacer le bleu du thème par le vert sauge du jardin */
+  /* Remplacer le bleu du thème par l'encre du carnet */
   --accent: #496A8A;
 }
 /* Intégrer le bandeau titre au fond papier */
@@ -61,7 +61,7 @@ article a {
 }
 
 .post-cover {
-  border: 5pt solid #496A8A; /* cadre fin, vert sauge */
+  border: 5pt solid #496A8A; /* cadre fin, bleu nuancé */
   padding: 4px;
 }
 

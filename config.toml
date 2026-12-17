@@ -7,7 +7,7 @@ paginate = 3
 # Indiquez le chemin relatif de votre fichier custom.css depuis le dossier assets ou static
   contentTypeName = "posts"
   themeColor = "blue"
-  favicon = "img/favicon/vert.png"
+  favicon = "/img/favicon/carnet.png"
   showMenuItems = 7
   showLanguageSelector = false
   fullWidthTheme = false
