@@ -29,7 +29,7 @@ paginate = 3
 
 
     [languages.fr.params.logo]
-      logoText = "Mon carnet numérique | Une expérience avec l'aide de l'IA"
+      logoText = "Mon carnet numérique"
       logoHomeLink = "/"
 
     [languages.fr.menu]
