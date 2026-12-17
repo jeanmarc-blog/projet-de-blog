@@ -2,7 +2,7 @@
 body {
   background-color: #FAF9F6;
   color: #333333;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 18px;
   line-height: 1.6;
 }
@@ -14,14 +14,14 @@ main, .content {
   padding: 0 20px;
 }
 
-/* Liens vert sauge */
+/* Liens */
 a {
-  color: #5a7d5a;
+   color: #496A8A;
 }
 
 :root {
   /* Remplacer le bleu du thème par le vert sauge du jardin */
-  --accent: #5a7d5a;
+  --accent: #496A8A;
 }
 /* Intégrer le bandeau titre au fond papier */
 .logo {
@@ -57,20 +57,21 @@ a {
 .post-meta,
 .posts-list a,
 article a {
-  color: #5a7d5a;
+  color: #496A8A;
 }
 
 .post-cover {
-  border: 5pt solid #5a7d5a; /* cadre fin, vert sauge */
+  border: 5pt solid #496A8A; /* cadre fin, vert sauge */
   padding: 4px;
 }
 
 .logo {
-  font-family: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-  font-style: italic;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-style: normal;
+  font-weight: 600;
   font-size: 1.6rem;
-  color: #4a6741;
-}
+  color: #344F6B;
+}}
 
 .date-liste {
   font-size: 0.8em;
@@ -85,8 +86,8 @@ article a {
 
 /* Le badge "à lire aussi" en harmonie papier */
 .pagination__title-h {
-  background-color: transparent;  /* ou #FAF9F6, ou même #5a7d5a */
-  color: #4a6741;
+  background-color: transparent;  /* ou #FAF9F6, ou même #496A8A */
+  color: #344F6B;
 }
 
    /* Empêcher Disqus de pousser la page hors de l'écran */
@@ -179,7 +180,7 @@ article a {
 .post-reaction {
  margin-top: 3rem;
   font-style: italic;
-  color: #4a6741;
+  color: #344F6B;
 }
 
 .menu {
@@ -205,7 +206,7 @@ article a {
 }
 
 .menu__inner a {
-  color: #5a7d5a;
+  color: #496A8A;
   text-decoration: none;
 }
 
