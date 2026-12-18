@@ -3,7 +3,6 @@ title: Après la fin (le film)
 date: 2026-12-18
 draft: false
 tags:
-  - humeur
 description: Pas une critique du film de Frédéric Lopez, juste quelques mots après l'avoir regardé.
 cover: /img/apres-la-fin-film.webp/
 statut:
