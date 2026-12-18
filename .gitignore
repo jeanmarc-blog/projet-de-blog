@@ -1,0 +1,16 @@
+# Notes de lecture privées (jamais publiées)
+notes-lectures/
+**/notes-lectures/
+
+# Fichier système
+.DS_Store
+Thumbs.db
+
+# Sortie générée par Hugo (Netlify la reconstruit lui-même)
+public/
+resources/_gen/
+.hugo_build.lock
+
+# État local d'Obsidian
+.obsidian/workspace.json
+.obsidian/workspace*

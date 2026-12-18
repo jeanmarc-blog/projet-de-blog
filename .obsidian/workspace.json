@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "#humeur",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -200,7 +200,7 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "7d97cdf0a5ae9549",
+  "active": "8cde0e0731e2ea93",
   "lastOpenFiles": [
     "public/tags/film/page/1/index.html",
     "public/tags/film/page/1",
