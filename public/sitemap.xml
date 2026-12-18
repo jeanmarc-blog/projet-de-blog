@@ -2,17 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/tags/carnet/</loc>
-    <lastmod>2026-12-16T10:10:38+01:00</lastmod>
+    <loc>http://localhost:1313/posts/apr%C3%A8s-la-fin/</loc>
+    <lastmod>2026-12-18T16:10:08+01:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/carnets/decembre-2026/</loc>
-    <lastmod>2026-12-16T10:10:38+01:00</lastmod>
+    <loc>http://localhost:1313/tags/humeur/</loc>
+    <lastmod>2026-12-18T16:10:08+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
-    <lastmod>2026-12-16T10:10:38+01:00</lastmod>
+    <lastmod>2026-12-18T16:10:08+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
-    <lastmod>2026-12-16T10:10:38+01:00</lastmod>
+    <lastmod>2026-12-18T16:10:08+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/tags/carnet/</loc>
+    <lastmod>2026-12-18T15:23:01+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/carnets/decembre-2026/</loc>
+    <lastmod>2026-12-18T15:23:01+01:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/ia/</loc>
     <lastmod>2026-12-13T09:28:31+01:00</lastmod>
