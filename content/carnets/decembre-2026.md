@@ -7,7 +7,7 @@ tags:
 description: Quelques instantanés que je publie dans mon dernier carnet de l'année 2026, histoire de me souvenir
 cover: /img/machine.jpg
 ---
->Chaque mois, je garde quelques traces écrites de ce qu'ont été les semaines passées. À terme, cela pourra devenir un vrai journal de bord. J'y rassemble quelques réflexions personnelles. Vous pourrez les découvrir dans [cette liste](/tags/carnet/).
+*Chaque mois, je garde quelques traces écrites de ce qu'ont été les semaines passées. À terme, cela pourra devenir un vrai journal de bord. J'y rassemble quelques réflexions personnelles. Vous pourrez les découvrir dans [cette liste](/tags/carnet/).*
 ## Prologue
 Dans mes deux derniers carnets, ceux d’octobre et de novembre, j’ai consacré une grande partie du contenu à relater comment je suis arriver à relancer ce blog, les obstacles et les solutions trouvées pour qu’il devienne ce qu’il est maintenant.
 

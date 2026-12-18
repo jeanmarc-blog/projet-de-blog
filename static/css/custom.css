@@ -240,5 +240,37 @@ article a {
     display: inline-block !important;
     white-space: nowrap;
   }
+}/* Présentation des citations */
+
+blockquote {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.05em;
+  line-height: 1.7;
+  font-style: normal;
 }
+
+/* Guillemets décoratifs pour les citations */
+
+blockquote {
+  position: relative;
+  padding-left: 1.5em;
+}
+
+blockquote::before {
+  content: "« " !important;
+  display: block !important;
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #496A8A;
+  font-family: Georgia, serif;
+  font-size: 1.5em;
+  line-height: 1;
+}
+
+/* Supprimer l'ancien symbole du thème Terminal */
+
+blockquote p::before {
+  content: none !important;
+  display: none !important;
 }
