@@ -55,8 +55,8 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:humeur",
-                "matchingCase": false,
+                "query": "",
+                "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -79,8 +79,7 @@
               "title": "Signets"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -201,7 +200,7 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "7d97cdf0a5ae9549",
+  "active": "8cde0e0731e2ea93",
   "lastOpenFiles": [
     "public/tags/humeur/index.xml",
     "public/tags/humeur/page/1/index.html",
