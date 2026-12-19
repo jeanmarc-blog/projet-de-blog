@@ -15,7 +15,7 @@
               "state": {
                 "file": "content/posts/Après la fin.md",
                 "mode": "source",
-                "source": false
+                "source": true
               },
               "icon": "lucide-file",
               "title": "Après la fin"
@@ -56,7 +56,7 @@
               "type": "search",
               "state": {
                 "query": "#humeur",
-                "matchingCase": true,
+                "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
                 "extraContext": false,
@@ -79,7 +79,8 @@
               "title": "Signets"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -200,7 +201,7 @@
       "bases:Créer une nouvelle base": false
     }
   },
-  "active": "8cde0e0731e2ea93",
+  "active": "847f2d1437e8cd7f",
   "lastOpenFiles": [
     "public/tags/film/page/1/index.html",
     "public/tags/film/page/1",
