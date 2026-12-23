@@ -11,7 +11,7 @@ statut:
 ---
 > Quelques notes à propos du film [Après la fin](https://www.allocine.fr/article/fichearticle_gen_carticle=1000236345.html), réalisé en 2025 par Frédéric Lopez. C'est l'histoire de Louis Derungs, amputé de ses deux bras à la suite d'un accident. L'émouvante histoire d'une reconstruction.
 
-J'ai regardé ce film hier soir.  Il s’agit d’une adaptation assez libre du livre autobiographique de Louis Derungs,« [15000 volts. Dix ans après](https://www.editionsfavre.com/livres/15-000-volts-2/) » et premier film de Frédéric Lopez qu'on a pu voir dans "Rendez-vous en terre inconnue" ou "Un dimanche à la campagne".
+J'ai regardé ce film hier soir.  Il s’agit d’une adaptation assez libre du livre autobiographique de Louis Derungs, « [15000 volts. Dix ans après](https://www.editionsfavre.com/livres/15-000-volts-2/) » et premier film de Frédéric Lopez qu'on a pu voir dans "Rendez-vous en terre inconnue" ou "Un dimanche à la campagne".
 
 Dans ce film, l'auteur, pour la première fois acteur, y joue son propre rôle aux côtés de Natacha Lindinger, qu’on a pu voir récemment dans la série [Dr Seylan et Cindy](https://fr.wikipedia.org/wiki/Dr_Seylan_%26_Cindy). À nouveau, elle campe le rôle d'une femme médecin.
 

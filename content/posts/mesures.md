@@ -3,7 +3,6 @@ title = "Mesures"
 date = "2020-07-28T11:11:27+02:00"
 author = "Jean-Marc"
 authorTwitter = "" #do not include @
-cover = ""
 tags = ["BLOG", "OUTILS"]
 keywords = ["", ""]
 description = "Mesurer les performances d'un site internet ne dit pas tout, évidemment, mais cela donne une idée de son fonctionnement."

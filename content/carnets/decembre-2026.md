@@ -8,6 +8,7 @@ description: Quelques instantanés que je publie dans mon dernier carnet de l'an
 cover: /img/machine.jpg
 ---
 *Chaque mois, je garde quelques traces écrites de ce qu'ont été les semaines passées. À terme, cela pourra devenir un vrai journal de bord. J'y rassemble quelques réflexions personnelles. Vous pourrez les découvrir dans [cette liste](/tags/carnet/).*
+
 ## Prologue
 Dans mes deux derniers carnets, ceux d’octobre et de novembre, j’ai consacré une grande partie du contenu à relater comment je suis arriver à relancer ce blog, les obstacles et les solutions trouvées pour qu’il devienne ce qu’il est maintenant.
 
@@ -16,6 +17,7 @@ Ce carnet sera un peu différent. J’ai envie de laisser une place important au
 ![Colmar, Parc du Champ-de-Mars](/img/dec26/colmar.webp)
 
 Cet automne, je redécouvre la ville de Colmar. J’ai aimé flâner dans le parc du Champ-de-Mars. Même si le ciel était bas, la visite de ce lieu aux belles perspectives m’a inspiré.
+
 ## Blog et écriture
 *Petit retour sur les articles écrits ce mois*. 
 
@@ -64,3 +66,6 @@ Une gare, celle de St-Gallen, m’invite au voyage immobile. Je peux être assis
 
 *« S’il te plaît, dessine-moi un mouton. »* Le Petit-Prince de St-Exupéry a trouvé son musée à Soleure, grâce à un lecteur passionné. Le jeune garçon, juché sur le monde, nous accueille, comme pour nous inciter à croire, malgré tout, qu’une paix est possible.
 
+![Un clin d'œil "céleste" à l'approche de Noël](/img/dec26/audincourt.webp/)
+
+Veille de Noël. Là où les esprits cartésiens n'y verront que la plume d'un pigeon, je me surprends à penser qu'un ange a pu passer par-là, laissant ici une petite trace de sa venue, dans ce temple protestant d'Audincourt (F). Noël, c'est une visite, celle des messagers célestes qui viennent annoncer une bonne nouvelle. Laissons-les alors entrer dans nos maisons et nos cœurs.

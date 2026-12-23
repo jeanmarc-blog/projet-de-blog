@@ -1,14 +1,20 @@
 +++
-title = "Disqus pour les commentaires"
+title = "Pas de commentaires dans mon carnet"
 date = "2020-08-31T15:32:37+02:00"
-author = "Jean-Marc"
-authorTwitter = "" #do not include @
-cover = "img/comment.jpg"
 tags = ["BLOG", "OUTILS"]
 keywords = ["", ""]
-description = "La lecture d'un article peut susciter des remarques et des commentaires. Il existe un service 'Disqus' qui permet de prendre part à la discussion. Je l'ai intégré. À voir dans le temps si je le conserve ou non, car il n'a pas que des avantages."
+description = "La lecture d'un article peut susciter des remarques et des commentaires. Au début, j'ai installé Disqus que j'ai retiré par la suite. Il existe toujours la possibilité de réagir à un contenu en m'envoyant un e-mail."
 showFullContent = false
 +++
+
+*Mise à jour le 23 décembre 2026*
+
+# Les commentaires ont été désactivés depuis novembre 2026.
+En reprenant ce blog en 2026, je me suis un peu plus intéressé à *Disqus* et j'ai pu lire qu'il pouvait se montrer problématique en ce qui concerne l'utilisation des données. J'ai donc décidé de renoncer. En pensant aussi à la visibilité de mon **carnet numérique**, je me rends compte que celui-ci est surtout un espace personnel peu visible et donc que les commentaires n'ont pas encore de pertinence aujourd'hui.
+
+Cela ne veut pas dire que je renonce à l'échange et la discussion; ce sera toujours possible via le courrier électronique. En bas de chaque contenu, il y a un lien cliquable pour m'écrire.
+
+Je laisse ici le contenu que j'avais écrit le 31 août 2020 en tant qu'archive.
 
 ## Pourquoi des commentaires ?
 

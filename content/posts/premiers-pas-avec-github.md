@@ -3,7 +3,6 @@ title = "Premiers pas avec github"
 date = "2020-07-04"
 author = "Jean-Marc"
 authorTwitter = "" #do not include @
-cover = ""
 tags = ["BLOG", "OUTILS", "GEEK"]
 keywords = ["", ""]
 description = "Passer du projet d'un *petit* blog élaboré et développé en local vers un blog en ligne, visible et accessible de tous."

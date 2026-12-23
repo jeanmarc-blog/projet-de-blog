@@ -3,7 +3,6 @@ title = "Décembre"
 date = "2020-12-02T16:21:10+01:00"
 author = "Jean-Marc Leresche"
 authorTwitter = "jleresche" #do not include @
-cover = "/img/decembre.jpg"
 tags = ["CARNET", "BLOG", "MOIS"]
 keywords = ["", ""]
 description = "Décembre. Le mois des calendriers de l'Avent, des biscuits, des préparatifs de Noël, des invitations à envoyer… Ah, ben, sûrement que cette année, y en aura moins ou plus, mais à moins de gens. L'occasion de laisser quelques notes. Juste pour le plaisir d'écrire et rien de plus."

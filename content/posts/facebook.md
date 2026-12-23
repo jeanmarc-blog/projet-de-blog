@@ -3,7 +3,6 @@ title = "Hello ne croit plus en Facebook"
 date = "2020-08-02T15:00:39+02:00"
 author = "Jean-Marc"
 authorTwitter = "" #do not include @
-cover = ""
 tags = ["PARTAGE", "PRATIQUE", "RESEAU", "DIFFUSION", "EXPRESSION"]
 keywords = ["", ""]
 description = "Les followers et les likes sont désormais tous faux. Ils n’ont que la signification religieuse que nous leur accordons. *Ploum.net* (voir contenu de cet article)."

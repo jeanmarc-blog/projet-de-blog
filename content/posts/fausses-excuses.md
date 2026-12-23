@@ -3,7 +3,6 @@ title = "Fausses bonnes excuses"
 date = "2020-08-30T18:26:53+02:00"
 author = "Jean-Marc"
 authorTwitter = "" #do not include @
-cover = "img/start.jpg"
 tags = ["BLOG", "EXPRESSION", "MOTIVATION", "PRATIQUE"]
 keywords = ["", ""]
 description = "On trouve de bonnes excuses pour ne pas sauter le pas. Alors, tentons de les démonter. Ensuite, chacun choisira s'il les garde ou non pour se lancer… Ou pas !"

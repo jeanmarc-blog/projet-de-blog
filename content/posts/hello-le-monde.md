@@ -3,7 +3,6 @@ title = "Hello Le Monde"
 date = "2020-07-25T15:10:31+02:00"
 author = "Jean-Marc"
 authorTwitter = "" #do not include @
-cover = ""
 tags = ["BLOG", "RESEAU", "EXPRESSION"]
 keywords = ["", ""]
 description = "Le blog est un moyen d'expression avec la conviction que ce que l'auteur y écrit a du poids."

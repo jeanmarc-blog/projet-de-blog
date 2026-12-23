@@ -3,7 +3,6 @@ title = "Lancer son propre blog"
 date = "2020-08-27T11:06:42+02:00"
 author = "Jean-Marc"
 authorTwitter = "" #do not include @
-cover = "img/machine.jpg"
 tags = ["BLOG", "EXPRESSION", "DIFFUSION", "MOTIVATION"]
 keywords = ["", ""]
 description = "Il y a d'excellentes raisons de lancer son propre blog. Il y en a d'autres, toutes aussi pertinentes, pour ne pas le faire. Un **petit tour d'horizon** des *pour* et des *contre*. La liste n'est pas exhaustive et de loin. Heureusement !"
