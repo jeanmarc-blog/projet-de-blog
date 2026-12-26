@@ -14,9 +14,13 @@ Dans mes deux derniers carnets, ceux d’octobre et de novembre, j’ai consacr�
 
 Ce carnet sera un peu différent. J’ai envie de laisser une place important aux souvenirs. J’y publie donc quelques photos prises tout au long de l’année, sans ordre chronologique. Ce sont des instantanés que je retiens au moment de publier.
 
-![Colmar, Parc du Champ-de-Mars](/img/dec26/colmar.webp)
+## Photo de saison
 
-Cet automne, je redécouvre la ville de Colmar. J’ai aimé flâner dans le parc du Champ-de-Mars. Même si le ciel était bas, la visite de ce lieu aux belles perspectives m’a inspiré.
+
+![Givre du mois de décembre, signe que l’hiver s’installe en lumière](/img/dec26/givre.WEBP/)
+
+Un nouveau jour se lève. Le soleil vient faire fondre les premiers frimas de la nuit. Beauté éphémère figée, captée… Encore quelques secondes et tout aura disparu. Fugacité d’un moment volé.
+
 
 ## Blog et écriture
 *Petit retour sur les articles écrits ce mois*. 
@@ -26,6 +30,8 @@ Je suis encore revenu sur l’histoire de ce blog-carnet et de son évolution, a
 
 
 J’ai ensuite consacré une page à mon usage de l’IA dans la construction de ce blog-carnet. Je m’en explique en répondant à cette question « [Vous avez dit IA ?, Oui, et pourquoi pas ?](/ia/) » Loin d’encenser ou de diaboliser l’outil, j’y vois un révélateur de mes propres réflexions… Mais, je n’en dis pas plus ici.
+
+Enfin, un billet pour ne pas oublier le film de Frédéric Lopez [Après la fin](/posts/après-la-fin/), qui relate le parcours résilient de Louis Derungs, amputé de ses deux bras.
 
 J’ai écrit une micro-nouvelle. J’aime bien m’imposer un petit défi d’écriture. La voici :
 
@@ -37,16 +43,21 @@ J’ai écrit une micro-nouvelle. J’aime bien m’imposer un petit défi d’�
 
 N’hésitez pas à visiter le site [Nouvelles d'Harfang: TOUT SUR LA MICRO-NOUVELLE](https://nouvellesdharfang.blogspot.com/2015/01/tout-sur-la-micro-nouvelle.html)) pour en découvrir d’autres auteurs.
 
-![Cavergno, Valle Maggia (Tessin)](/img/dec26/cavergno.webp)
 
-Le Tessin offre un charme un peu hors du temps : ici, le village de Cavergno au fond de la Valle Maggia. De magnifiques maisons en pierres sèches, des balcons boisés. Regards vers le ciel. La montagne. Majestueuse.
 
 ## Photos inspirantes
 *Quelques instantanés de cette année*
 
-![Givre du mois de décembre, signe que l’hiver s’installe en lumière](/img/dec26/givre.WEBP/)
+![Cavergno, Valle Maggia (Tessin)](/img/dec26/cavergno.webp)
 
-Un nouveau jour se lève. Le soleil vient faire fondre les premiers frimas de la nuit. Beauté éphémère figée, captée… Encore quelques secondes et tout aura disparu. Fugacité d’un moment volé.
+Le Tessin offre un charme un peu hors du temps : ici, le village de Cavergno au fond de la Valle Maggia. De magnifiques maisons en pierres sèches, des balcons boisés. Regards vers le ciel. La montagne. Majestueuse.
+
+
+
+![Colmar, Parc du Champ-de-Mars](/img/dec26/colmar.webp)
+
+Cet automne, je redécouvre la ville de Colmar. J’ai aimé flâner dans le parc du Champ-de-Mars. Même si le ciel était bas, la visite de ce lieu aux belles perspectives m’a inspiré.
+
 
 ![Le port de Morges (Canton de Vaud)](/img/dec26/morges.WEBP)
 
@@ -68,4 +79,4 @@ Une gare, celle de St-Gallen, m’invite au voyage immobile. Je peux être assis
 
 ![Un clin d'œil "céleste" à l'approche de Noël](/img/dec26/audincourt.webp/)
 
-Veille de Noël. Là où les esprits cartésiens n'y verront que la plume d'un pigeon, je me surprends à penser qu'un ange a pu passer par-là, laissant ici une petite trace de sa venue, dans ce temple protestant d'Audincourt (F). Noël, c'est une visite, celle des messagers célestes qui viennent annoncer une bonne nouvelle. Laissons-les alors entrer dans nos maisons et nos cœurs.
+Veille de Noël. Là où les esprits cartésiens n'y verront que la plume d'un pigeon, je me surprends à penser qu'un ange a pu passer par-là, laissant ici une petite trace de sa venue, dans ce temple protestant d'Audincourt (F). Noël, c'est une visite, celle des messagers célestes qui viennent annoncer une bonne nouvelle. Laissons-les alors entrer dans nos maisons et nos cœurs, car *« certains, en pratiquant l’hospitalité ont accueillis des anges sans le savoir. »*
