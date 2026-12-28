@@ -1,15 +1,15 @@
 ---
-title: Philosophie de mon jardin numérique
+title: Philosophie de mon carnet numérique
 date: 2020-06-26T16:44:44+02:00
 draft: false
 cover: /img/cahier-jardin.jpg
-description: Qu'est-ce 
+description: Qu'est-ce
 ---
 
 
 Qu’est-ce qui m'a amené à passer d'un blog "classique" à un jardin numérique ? Et quelle est la philosophie qui me guide dans ce projet ?
 
-*Image de couverture générée par ChatGPT* • **_Mise à jour le 27 octobre 2026_**
+*Image de couverture générée par ChatGPT* • **_Mise à jour le 27 décembre 2026_**
 
 
 > *Un blog parmi tant d'autres. Un blog pas comme les autres. Pourquoi ? Parce qu'il est unique, parce que c'est le mien.*

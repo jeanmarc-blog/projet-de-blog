@@ -4,59 +4,43 @@ date: 2026-09-26
 draft: false
 ---
 
-*Mise à jour du 26.09.2026*
+*Mise à jour du 28.12.2026*
 
-Cette page s'inspire du concept ["*Now*"](https://sive.rs/nowff). Elle reflète ce qui occupe mon attention aujourd'hui. Elle est mise à jour lorsque mes priorités changent.
+Cette page s'inspire du concept ["*Now*"](https://sive.rs/nowff). Il y a aussi une version francophone de ce concept à l’adresse [en ce moment](https://encemoment.site/). Elle reflète ce qui occupe mon attention aujourd'hui. Elle est mise à jour lorsque mes priorités changent.
 
-## Le blog
+## Le blog devenu carnet numérique
 
-Je reconstruis progressivement ce carnet de blog, sans repartir pour autant de zéro. Mon objectif est de mieux comprendre le fonctionnement d'un site statique et de publier régulièrement plutôt que parfaitement. Je progresse par tâtonnements, par erreurs, par petites touches. Ce n'est pas parfait, et cela ne le sera sans doute jamais. Ce n'est pas ce que je recherche d'ailleurs.
+Ça y est ! On arrive à la fin de l’année et je suis content ! Je n’ai pas honte de le dire. En voici la principale raison :  mon carnet numérique a la forme que je souhaitais et qui me plaît. C’est important. Après plusieurs tentatives plus ou moins fructueuses, il a ce nouveau look. 
+J’ai fait le choix de ne pas supprimer le contenu précédent, mais plutôt de l’utiliser pour de nouveaux billets. Et ça marche, parce que des articles d’il y a plus de six ans résonnent  aujourd’hui avec encore plus de pertinence. Découverte très prometteuse pour la suite.
 
-Je découvre Hugo, GitHub, Netlify et les possibilités offertes par l'intelligence artificielle dans le processus d'écriture et de publication.
+À l’image d’un carnet physique, ce *carnet numérique* n’est pas un modèle de perfection. Il est le témoin de mes essais, réussites, échecs et recommencements. Je le complète **sans pression**, sans rechercher une audience à tout prix, loin des réseaux sociaux. L’adresse est publique et chacun peut y accéder. J’y adopte les principes du *Slow Web* et ça me va bien.
 
-## L'apprentissage
+## L'apprentissage avec l’IA
 
-J'apprends à dialoguer avec l'IA pour m'aider à réfléchir, organiser mes idées et améliorer mes textes.
-
-Je cherche moins des réponses toutes faites que des occasions d'apprendre. L'IA me donne des réponses accessibles à des problèmes ou des questions techniques.
+Dans mon processus d’écriture, je recours à l’intelligence artificielle (IA) et je ne m’en cache pas, mais je sais aussi m’en distancer. Elle est un compagnon, mais l’écriture m’appartient et je ne la délègue pas. Ma page [Vous avez dit IA ? Oui et pourquoi pas ?](/ia) explique ma démarche.
 
 ## L'écriture
 
-Je souhaite développer une écriture plus personnelle, tout en étant assistée par de l'IA. Je pense que c'est possible.
-
-J'expérimente différents formats :
-- notes courtes ;
-- réflexions ;
-- récits d'expérience ;
-- billets sur la technologie et l'IA.
+Dans mon carnet numérique, vous y trouverez, un peu dans le désordre, des contenus sous différents formats  :
+- [carnets mensuels](/carnets/) (où je partage des photos personnelles et des textes au fil des jours, sans contrainte) ;
+- notes courtes (brefs retours sur des films ou des livres) ;
+- réflexions (billets fouillés autour d’un thème) ;
+- récits d'expérience (retours sur la mise en place de ce carnet) ;
+- billets sur la technologie et l'IA (autour du processus d’écriture).
 
 ## La philosophie du projet
 
-Ce blog est aussi un laboratoire où je teste et je risque.
-
-Je veux montrer ce qu'une personne ayant peu de connaissances techniques peut construire avec de la curiosité, du temps et l'aide d'outils modernes.
+Si le format a un peu changé, la philosophie reste la même : lieu d’expérimentation où tout devient plus ou moins possible. J’y développe un peu plus ma pensée sur la page [philosophie](/philosophie/).
 
 ## En dehors du clavier
 
-J'accorde une place importante à la marche, à l'observation du quotidien, notamment par la photographie (mon téléphone est à portée de main) et à la réflexion sur les changements de notre époque, à la psychologie, la philosophie, la théologie.
+J'accorde une place non négligeable à la marche, à l'observation du quotidien, notamment par la photographie (mon téléphone est à portée de main) et à la réflexion sur les changements de notre époque, à la psychologie, la philosophie, la théologie.
 
-## À venir
+Et j’aime toujours le café, le chocolat, une bonne bière, lire, écrire, méditer et tant d’autres choses encore.
 
-Dans les prochains mois, je souhaite :
-- stabiliser le site ;
-- enrichir les pages permanentes ;
-- publier plus régulièrement ;
-- approfondir ma compréhension de l'intelligence artificielle.
+Dès février, mon emploi du temps professionnel va s’alléger. Je n’ai pas encore de projet précis pour la suite. Pendant un temps, je pourrais me consacrer avec un peu plus de sérieux à toutes ces occupations. Et peut-être me passionner pour de nouvelles.
 
-## En pause
- 
-J'ai volontairement mis certaines idées de côté.
- 
-- apprendre davantage de langages de programmation ; J'essaie déjà de maîtriser celui-ci
-- retravailler entièrement le design du blog ; j'y vais par petites touches
-- lancer d'autres projets web ; j'évite de me disperser.
- 
-Pour le moment, je préfère me concentrer et m'améliorer sur l'écriture et la compréhension des outils que j'utilise déjà.
+Vous l’aurez compris : dans mon carnet, comme dans ma vie, tout est ouvert !
 
 ---
 

@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "content/carnets/decembre-2026.md",
+                "file": "content/actuel.md",
                 "mode": "source",
-                "source": false,
+                "source": true,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "decembre-2026"
+              "title": "actuel"
             }
           }
         ]
@@ -179,7 +179,7 @@
             "state": {
               "type": "file-properties",
               "state": {
-                "file": "content/carnets/decembre-2026.md"
+                "file": "content/actuel.md"
               },
               "icon": "lucide-info",
               "title": "Propriétés du fichier"
@@ -205,11 +205,13 @@
   },
   "active": "590fd4ef9766543f",
   "lastOpenFiles": [
+    "content/philosophie.md",
+    "content/actuel.md",
+    "content/carnets/decembre-2026.md",
     "content/posts/Après la fin.md",
     "content/posts/j'ai créé une page Actuel.md",
     "content/posts/pourquoi-pas-décembre.md",
     "content/posts/decembre.md",
-    "content/carnets/decembre-2026.md",
     "content/posts/reprise-du-blog.md",
     "public/img/dec26/audincourt.webp",
     "static/img/dec26/audincourt.webp",
@@ -231,8 +233,6 @@
     "content/posts/juillet.md",
     "content/posts/janvier.md",
     "content/posts/hello-le-monde.md",
-    "content/posts/fevrier.md",
-    "content/posts/fausses-excuses.md",
     "public/img/15000volts.webp",
     "public/img/apres-la-fin-film.webp",
     "public/tags/film/page/1/index.html",
